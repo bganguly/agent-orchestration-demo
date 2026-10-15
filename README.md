@@ -13,7 +13,6 @@ exposed as an **MCP server** over stdio — connectable from Claude Desktop, Cla
 | Endpoint | URL |
 |---|---|
 | **App** | https://agent-frontend-77y7e2wykq-uc.a.run.app |
-| **API** | available on demand |
 | **Portfolio demo** | https://bganguly.github.io/#multi_agent |
 
 > Cloud Run scales to zero when idle; first request may take ~5–10 s to wake.
