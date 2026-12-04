@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start -p 3011",
     "lint": "next lint",
-    "prepare": "husky"
+    "prepare": "husky || true"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,css,html}": "prettier --write"
