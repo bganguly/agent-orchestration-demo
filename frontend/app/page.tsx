@@ -149,22 +149,22 @@ export default function Home() {
   return (
     <div style={{ display: "flex", flexDirection: "column", height: "100vh", overflow: "hidden" }}>
       {/* Header */}
-      <header style={{ padding: "10px 20px", borderBottom: "1px solid var(--border)", background: "var(--surface)", flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <div>
-          <a
-            href={PORTFOLIO_URL}
-            onClick={handleBack}
-            style={{ fontSize: 10, color: "var(--text-2)", textDecoration: "none", display: "block", marginBottom: 4, transition: "color 0.15s" }}
-            onMouseEnter={e => (e.currentTarget.style.color = "var(--accent)")}
-            onMouseLeave={e => (e.currentTarget.style.color = "var(--text-2)")}
-          >← Portfolio</a>
-          <span style={{ fontSize: 10, fontFamily: "monospace", letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--accent)" }}>
-            Agent Orchestration Demo
-          </span>
-          <h1 style={{ fontSize: 14, fontWeight: 600, color: "var(--text)", margin: 0 }}>
-            LangGraph · Multi-agent research · MCP server
-          </h1>
-        </div>
+      <header style={{ position: "sticky", top: 0, zIndex: 40, width: "100%", height: "3.5rem", display: "flex", alignItems: "center", padding: "0 1.25rem", background: "rgba(15,15,19,0.9)", backdropFilter: "blur(16px)", WebkitBackdropFilter: "blur(16px)", borderBottom: "1px solid rgba(255,255,255,0.08)", flexShrink: 0 }}>
+        <a
+          href={PORTFOLIO_URL}
+          onClick={handleBack}
+          style={{ fontSize: "0.8125rem", color: "#a1a1aa", textDecoration: "none", display: "flex", alignItems: "center", gap: "0.4rem", transition: "color 0.15s" }}
+          onMouseEnter={e => (e.currentTarget.style.color = "#fff")}
+          onMouseLeave={e => (e.currentTarget.style.color = "#a1a1aa")}
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M19 12H5M5 12l7-7M5 12l7 7" />
+          </svg>
+          Portfolio
+        </a>
+        <span style={{ flex: 1, textAlign: "center", fontWeight: 600, fontSize: "0.9375rem", color: "#e2e4ef" }}>
+          Agent Orchestration Demo
+        </span>
 
         <div className="flex items-center gap-1 sm:gap-2 shrink-0">
           <span className="hidden sm:inline text-xs font-mono uppercase tracking-wider" style={{ color: "var(--text-2)" }}>
